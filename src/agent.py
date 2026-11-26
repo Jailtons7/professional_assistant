@@ -4,6 +4,12 @@ from langchain_ollama import OllamaEmbeddings, ChatOllama
 from src.settings import EMBEDDING_MODEL, DB_DIR, COLLECTION_NAME, AGENT_MODEL
 from src.prompts import prompt
 
+
+NO_CONTEXT_RESPONSE = (
+    "I don't have enough information to answer this question. "
+    "Please contact Jailton Silva directly."
+)
+
 embeddings = OllamaEmbeddings(model=EMBEDDING_MODEL)
 db = Chroma(
     persist_directory=DB_DIR,
@@ -19,6 +25,10 @@ def get_context(question: str, k: int = 3) -> str:
 
 def handle_agent(question: str) -> str:
     context = get_context(question=question)
+
+    if not context.strip():
+        return NO_CONTEXT_RESPONSE
+
     chain = prompt | llm
     full_response = ""
     for chunk in chain.stream({"context": context, "question": question}):
