@@ -1,0 +1,51 @@
+# professional_profile.txt
+
+## Professional Summary
+
+Jailton Silva is a Back-End Software Developer with over 7 years of experience building software solutions, REST APIs, ETL pipelines, and data ingestion systems.
+
+He has experience working with monolithic architectures and distributed systems, modernizing legacy applications, optimizing performance, and integrating data from multiple sources.
+
+He enjoys solving complex back-end problems, designing scalable architectures, and building reliable systems that deliver real business value.
+
+He is currently looking for opportunities to grow as a software engineer and contribute to meaningful projects alongside strong engineering teams.
+
+## Technical Skills
+
+### Programming Languages
+- Python
+- JavaScript
+- TypeScript
+- Node.js
+
+### Back-End
+- Django
+- Django REST Framework
+- REST APIs
+- FastAPI
+
+### Databases and Data
+- PostgreSQL
+- Redis
+- ETL Pipelines
+- Data Ingestion
+- Data Integration
+
+### Infrastructure and DevOps
+- Docker
+- Kubernetes
+- AWS
+- Container Security
+- Supply Chain Security
+- Security Hardening
+
+### Architecture
+- Monolithic Systems
+- Distributed Systems
+- System Modernization
+- Performance Optimization
+- Security 
+
+### Front-End
+- Vue.js
+- Nuxt.js
