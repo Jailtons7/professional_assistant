@@ -1,8 +1,8 @@
 from langchain_chroma import Chroma
 from langchain_ollama import OllamaEmbeddings, ChatOllama
 
-from settings import EMBEDDING_MODEL, DB_DIR, COLLECTION_NAME, AGENT_MODEL
-from prompts import prompt
+from src.settings import EMBEDDING_MODEL, DB_DIR, COLLECTION_NAME, AGENT_MODEL
+from src.prompts import prompt
 
 embeddings = OllamaEmbeddings(model=EMBEDDING_MODEL)
 db = Chroma(
@@ -15,10 +15,6 @@ llm = ChatOllama(model=AGENT_MODEL, temperature=0.1)
 
 def handle_agent(question: str) -> str:
     results = db.similarity_search_with_relevance_scores(query=question, k=3)
-    context = "\n\n".join(
-        doc.page_content
-        for doc, score in results
-    )
     context = "\n\n".join(doc.page_content for doc, score in results)
     chain = prompt | llm
     full_response = ""
