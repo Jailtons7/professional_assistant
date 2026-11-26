@@ -1,4 +1,4 @@
-from src.agent import agent
+from src.agent import handle_agent
 
 if __name__ == "__main__":
     print("=== Agente Profissional de Jailton Silva ===")
@@ -7,5 +7,5 @@ if __name__ == "__main__":
         question = input("\nO que você deseja saber hoje? ")
         if question.lower() == "sair":
             break
-        agent(question=question)
+        handle_agent(question=question)
     print("Foi ótimo falar com você!")

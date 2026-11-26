@@ -13,7 +13,7 @@ db = Chroma(
 
 llm = ChatOllama(model=AGENT_MODEL, temperature=0.1)
 
-def agent(question: str) -> str:
+def handle_agent(question: str) -> str:
     results = db.similarity_search_with_relevance_scores(query=question, k=3)
     context = "\n\n".join(
         doc.page_content
