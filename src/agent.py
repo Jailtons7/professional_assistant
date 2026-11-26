@@ -13,9 +13,12 @@ db = Chroma(
 
 llm = ChatOllama(model=AGENT_MODEL, temperature=0.1)
 
+def get_context(question: str, k: int = 3) -> str:
+    results = db.similarity_search_with_relevance_scores(query=question, k=k)
+    return "\n\n".join(doc.page_content for doc, score in results)
+
 def handle_agent(question: str) -> str:
-    results = db.similarity_search_with_relevance_scores(query=question, k=3)
-    context = "\n\n".join(doc.page_content for doc, score in results)
+    context = get_context(question=question)
     chain = prompt | llm
     full_response = ""
     for chunk in chain.stream({"context": context, "question": question}):
