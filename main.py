@@ -1,11 +1,23 @@
-from src.agent import handle_agent
+from src.agent import NO_CONTEXT_RESPONSE, create_agent
+
+
+def main():
+    agent = create_agent()
+    print("=== Jailton Silva's Professional Assistant ===")
+    print("=== Type 'sair' or 'exit' to end the conversation ===\n")
+    while True:
+        question = input("\nWhat would you like to know? ")
+        if question.strip().lower() in {"sair", "exit", "quit"}:
+            break
+
+        response = agent.run(question=question)
+        # Generated answers stream from the agent. The fallback is returned
+        # without streaming, so print it here.
+        if response == NO_CONTEXT_RESPONSE:
+            print(response)
+
+    print("It was great talking with you!")
+
 
 if __name__ == "__main__":
-    print("=== Agente Profissional de Jailton Silva ===")
-    print("=== Digite 'sair' para encerrar a conversa ===\n")
-    while True:
-        question = input("\nO que você deseja saber hoje? ")
-        if question.lower() == "sair":
-            break
-        handle_agent(question=question)
-    print("Foi ótimo falar com você!")
+    main()
