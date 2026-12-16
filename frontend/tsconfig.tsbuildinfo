@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/__tests__/App.spec.ts","./src/__tests__/useChat.spec.ts","./src/composables/useChat.ts","./src/types/chat.ts","./src/App.vue","./src/components/ChatMessageBubble.vue","./src/components/SuggestedQuestionChip.vue","./vite.config.ts"],"version":"5.9.3"}
