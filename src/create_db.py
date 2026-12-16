@@ -6,13 +6,13 @@ from langchain_core.documents import Document
 from langchain_ollama import OllamaEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-from settings import CONTEXT_FOLDER, DB_DIR, EMBEDDING_MODEL, COLLECTION_NAME
+from src.settings import Settings, get_settings
 
 
 def load_documents(folder: Path) -> list[Document]:
     docs = []
-    for f in folder.glob("*.txt"):
-        docs.extend(TextLoader(file_path=f, encoding="utf-8").load())
+    for file_path in sorted(folder.glob("*.txt")):
+        docs.extend(TextLoader(file_path=file_path, encoding="utf-8").load())
     return docs
 
 
@@ -21,25 +21,30 @@ def create_chunks(documents: list[Document]) -> list[Document]:
         chunk_size=256,
         chunk_overlap=50,
         length_function=len,
-        add_start_index=True
+        add_start_index=True,
     )
     return splitter.split_documents(documents=documents)
 
 
-def vectorize_chunks(chunks):
-    embeddings = OllamaEmbeddings(model=EMBEDDING_MODEL)
+def vectorize_chunks(chunks: list[Document], settings: Settings | None = None):
+    cfg = settings or get_settings()
+    embeddings = OllamaEmbeddings(
+        model=cfg.embedding_model,
+        base_url=cfg.ollama_base_url,
+    )
     return Chroma.from_documents(
         documents=chunks,
         embedding=embeddings,
-        collection_name=COLLECTION_NAME,
-        persist_directory=DB_DIR
+        collection_name=cfg.collection_name,
+        persist_directory=cfg.db_dir,
     )
 
 
-def create_db():
-    documents = load_documents(folder=CONTEXT_FOLDER)
+def create_db(settings: Settings | None = None):
+    cfg = settings or get_settings()
+    documents = load_documents(folder=cfg.context_folder)
     chunks = create_chunks(documents=documents)
-    db = vectorize_chunks(chunks=chunks)
+    db = vectorize_chunks(chunks=chunks, settings=cfg)
     print(f"Base criada com {db._collection.count()} chunks")
 
 
