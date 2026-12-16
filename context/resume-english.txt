@@ -1,5 +1,3 @@
-# professional_profile.txt
-
 ## Professional Summary
 
 Jailton Silva is a Back-End Software Developer with over 7 years of experience building software solutions, REST APIs, ETL pipelines, and data ingestion systems.
@@ -49,3 +47,136 @@ He is currently looking for opportunities to grow as a software engineer and con
 ### Front-End
 - Vue.js
 - Nuxt.js
+
+## Professional experiences
+
+### Promaxima Business Management (Start Sep 2019, End Dec 2021 - 2 years and 4 months)
+
+At Promaxima Business Management, Jailton Silva contributed creating a B2G Data Platform (Fonte de Preços) specialized in providing agility and automations in biddings process.
+
+#### Key responsabilities and achievments
+- Development and modernization of data pipelines and ETL processes (web scrapers);
+- Designing and developement of system integrations through Rest APIs;
+- Implemented new functionalities using technologies like Python, Django, Django Rest Framework, Selenium, Scrapy, Javascript, PostgresQL, Docker, Redis, Celery, Elasticsearch, AWS (EC2, S3, Lambda) and others;
+- Documented and tested the existing systems;
+- Analysed logs, debug applications and solved bugs in development, UAT and production environments;
+
+#### Used Technologies at Promaxima Business Management
+· Python
+· Django
+· Django REST Framework
+· JavaScript
+· PostgreSQL
+· Docker
+· Redis
+· Elasticsearch
+· Linux
+· Git
+· DigitalOcean
+
+### Data Stone (Start Mar 2022, End Mar 2024 - 2 years and 1 month)
+
+At Data Stone, Jailton Silva contributed creating a B2B Data Platform (Data Stone) specialized in commercial inteligence and lead generation.
+
+#### Key responsabilities and achievments
+
+- Led the development of B2B leads and prospects module, including ETL pipelines for data ingestion, transformation and enrichment;
+- Implemented and supported web crawlers/scrapers focusing on data extraction from social networks (Facebook, Instagram, TikTok, Twitter/X).
+- Actively contributed to discussions and proposed technical solutions for complex problems, ranging from architecture to query performance.
+- Developed new functionalities using technologies like Python, Django, Django Rest Framework, Flask, FastAPI, Javascript, Vuejs, PostgresQL, SQL Server,Docker, Redis, Celery, Elasticsearch and others
+- Analysed logs and solved bugs in development, UAT and production environment;
+- Deployed systems on cloud providers (DigitalOcean e AWS);
+- Fixed security issues: Medium, High and Critical CVEs.
+
+#### Used Technologies at Data Stone
+· Python
+· Django
+· Django REST Framework
+· JavaScript
+· Vuejs
+· PostgreSQL
+· MS SQL Server
+· Docker
+· Redis
+· Elasticsearch
+· Linux
+· Git
+· DigitalOcean
+
+### Geobyte Consultancy and GIS Technologies (Start Sep 2024, End Apr 2025 - 8 months)
+
+At Geobyte, Jailton Silva contributed creating a Data Platform specialized in Geographical Information System (GIS) technologies 
+for environmental monitoring in rural properties, supporting NGOs in reforestation and restorition initiatives across Brazil.
+
+#### Key responsabilities and achievments
+- Refactored a monolithic architecture into a distributed system using Celery and RabbitMQ, reducing the request-response cycle time by up to 96%;
+- Implemented caching for critical data, avoiding timeouts and improving endpoint’s performance in production environment;
+- Optimized complex SQL queries accelerating response time and reducing computational costs;
+- Developed new features using Python, Django, DRF, JavaScript, Vue.js, Nuxt.js and many other technologies;
+- Automated unit and integration tests, assuring stability and reliability in production code;
+- Active participation in hotfixes, focusing in fast analysis and mitigation of root causes;
+- Frequent participation in code reviews, sprint measurements, dailies and other Scrum ceremonies;
+
+#### Used technologies at Geobyte
+· Python
+· Django
+· Django REST Framework
+· Vue.js
+· Nuxt.js
+· Docker
+· RabbitMQ
+· Celery
+· PostgreSQL
+· PostGIS
+· Git
+· GitHub
+· Redis
+· Linux
+
+### Serasa Experian (Start Aug 2025, End Nov 2026 - 1 year 4 months)
+
+At Serasa Experian, Jailton Silva contributed modernizing a complex ecossystem of distributed services for agribusiness.
+
+#### Key responsabilities and achievments
+- Developed new features using Python, Django, DRF, JavaScript, TypeScript, Node, Nest.js, Adonisjs and many other technologies;
+- Played an important role in refactoring CNPJ alphanumeric validation in all python and javascript services;
+- Automated unit and integration tests, assuring stability and reliability in production code;
+- Frequent participation in code reviews, sprint measurements, dailies and other Scrum ceremonies;
+- Used Cursor AI to fix security vulnerabilities, reducing thousands of medium, high and critical CVEs;
+- Migrate ;
+
+#### Used technologies at Geobyte
+· Python
+· Django
+· Django REST Framework
+· Node
+· TypeScript
+· NestJs
+· Docker
+· Kubernetes
+· AWS Secrets Manager
+· AWS Code Pipeline
+· AWS Lambda
+· CI/CD Pipelines
+· Microsservices
+· RabbitMQ
+· Celery
+· PostgreSQL
+· MongoDB
+· Git
+· GitHub
+· BitBuket
+· Jira
+· Redis
+· Linux
+· MacOs
+· Cursor AI codding agent
+
+## Behavioral Competencies
+· Analytical profile.
+· Systems thinking and architectural vision.
+· Autonomy and a sense of responsibility.
+· Ability to solve complex problems.
+· Clear communication and collaboration with multidisciplinary teams.
+· Proactivity and a mindset focused on continuous improvement.
+· Commitment to the quality, sustainability, and evolution of the solutions developed.
